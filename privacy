@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang=“en”>
+<head>
+<meta charset=“utf-8">
+<meta name=“viewport” content=“width=device-width, initial-scale=1">
+<title>Mini Multiplayer Games: privacy</title>
+<style>
+body { font: 18px/1.6 -apple-system, system-ui, sans-serif; max-width: 38em; margin: 3em auto; padding: 0 1.2em; color: 1B1030_1; background: #fff; }
+h1 { line-height: 1.2; }
+</style>
+</head>
+<body>
+<h1>Mini Multiplayer Games: privacy</h1>
+<p>Mini Multiplayer Games collects nothing about you.</p>
+<ul>
+<li>There is no account and no sign-in.</li>
+<li>There are no ads, no analytics and no tracking.</li>
+<li>The app does not use the internet.</li>
+<li>Your settings, scores and puzzle progress are saved on your device. If you back up your device, they are part of that backup. Deleting the app deletes them from the device.</li>
+<li>The SHARE button in the garden sends a short text about today’s puzzles only when you press it, and only to the person or app you choose.</li>
+</ul>
+<p>This applies to everyone who plays, children included.</p>
+<p>Questions? Write to <a href=“mailto:krish.bhingradiya@gmail.com”>krish.bhingradiya@gmail.com</a>.</p>
+<p>If this ever changes, this page will change before the app does. Last updated 26 December 2026.</p>
+</body>
+</html>
