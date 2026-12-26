@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang=“en”>
+<head>
+<meta charset=“utf-8">
+<meta name=“viewport” content=“width=device-width, initial-scale=1">
+<title>Mini Multiplayer Games: help</title>
+<style>
+body { font: 18px/1.6 -apple-system, system-ui, sans-serif; max-width: 38em; margin: 3em auto; padding: 0 1.2em; color: 1B1030_1; background: #fff; }
+h1, h2 { line-height: 1.2; }
+</style>
+</head>
+<body>
+<h1>Mini Multiplayer Games: help</h1>
+<p>Something not working, or an idea to share? Write to <a href=“mailto:krish.bhingradiya@gmail.com”>krish.bhingradiya@gmail.com</a>. Please say which iPhone or iPad you have.</p>
+<h2>Can I play online with a friend?</h2>
+<p>No. Everybody plays on the same phone or iPad. The app does not use the internet.</p>
+<h2>How many people can play?</h2>
+<p>Belly Bump is for 1 to 4 players, Paddle Splash for 1, 2 or 4, and Tic-Tac-Toad for 1 or 2. When you play alone, the phone plays the other side. The three quiet puzzles are for one person.</p>
+<h2>I got a new phone. Where is my progress?</h2>
+<p>Progress is saved on your device only. It moves with a device backup. Deleting the app deletes it.</p>
+<h2>Privacy</h2>
+<p>The app collects nothing about you. <a href=“privacy.html”>Read the privacy page</a>.</p>
+</body>
+</html>
