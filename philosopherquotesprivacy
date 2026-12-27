@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang=en>
+<head>
+<meta charset=utf-8>
+<meta name=viewport content=width=device-width>
+<title>Philosopher Quotes: privacy</title>
+<style>
+body { font: 18px/1.6 -apple-system, sans-serif; max-width: 38em; margin: 2em auto; padding: 0 1.2em; }
+</style>
+</head>
+<body>
+<h1>Philosopher Quotes: privacy</h1>
+<p>Philosopher Quotes collects nothing about you.</p>
+<ul>
+<li>There is no account and no sign-in.</li>
+<li>There are no ads, no analytics and no tracking.</li>
+<li>What you read and save, and your daily quote times, stay on your device. If you back up your device, they are part of that backup. Deleting the app deletes them from the device.</li>
+<li>Daily quotes are planned by your own phone. No server sends them.</li>
+<li>Premium is bought from Apple. Apple handles the payment and never gives us your name or card. The app only asks Apple whether this device has Premium.</li>
+<li>When you share a quote, the picture goes only where you send it. The app can add a picture to your photos if you choose that. It cannot see your photos.</li>
+</ul>
+<p>Questions? Write to <a href=mailto:krish.bhingradiya@gmail.com>krish.bhingradiya@gmail.com</a>.</p>
+<p>If this ever changes, this page will change before the app does. Last updated 27 December 2026.</p>
+</body>
+</html>
